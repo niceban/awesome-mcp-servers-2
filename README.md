@@ -93,6 +93,8 @@ A curated list of awesome Model Context Protocol (MCP) servers. MCP is an open p
 
 ## Tools & Utilities
 
+- **[claw-army/claude-node](https://github.com/claw-army/claude-node)** - Python subprocess bridge for Claude Code CLI. Gives Python code direct access to Claude Code native capabilities via stream-json with explicit session lifecycle and process-level control.
+
 See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to help manage, configure, and work with MCP servers.
 
 <br />
